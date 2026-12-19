@@ -1,0 +1,19 @@
+finite_check.py
+n, certified pivots, minus first negative pivot index (no reflection, opposite sign)
+1 4 -3 -1
+2 8 -2 -2
+3 12 -4 -2
+4 16 -5 -2
+5 20 -4 -2
+6 24 -6 -2
+8 32 -6 -2
+10 40 -6 -2
+12 48 -8 -2
+
+kernel.py
+168 entries, worst residual 3.330801426178922e-16 failures without the half 84
+arbitrary pure output in the first excited state violates the midpoint estimate
+
+average.py
+360 triangular phase averages, max residual 1.8511316225648173e-16 missing fractional offset detected in 360
+parity class controls: even and odd copies

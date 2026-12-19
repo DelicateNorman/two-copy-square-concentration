@@ -1,5 +1,9 @@
 # Can asymmetry improve concentration at the difference port?
 
+**Proposed answer: no.** After submitting [#3369](https://github.com/OpenRSI-Foundation/physics-commons/issues/3369) we found a [complete argument](midpoint/proof.pdf) · [reproduction](midpoint/README.md) · [checks](midpoint/verification.md). Applying the signed Fourier estimate to the output and bounding matrix entries by midpoint probabilities gives the sharp rate $16G/\pi$ even for different independent inputs. This is a claim for review.
+
+## Original proposal and sum-port estimates
+
 **Xinglang Zhang** (Independent Researcher) and **Zhiqing Cui** (HKUST), proposers, equal contributions (50% each): supervision and computing resources.
 
 [12-page proof](proof.pdf) · [Question](result.md) · [Work log](log.md) · [Timed technical excerpts](trace.jsonl) · [Numerical output](check_output.txt)
