@@ -1,0 +1,10 @@
+# 12. Context and scope
+
+- [Nicola, Romero and Trapasso](https://arxiv.org/abs/2112.09675v2), Theorem 1.1, establish existence of optimizers for fixed finite-measure regions, in particular for the ambiguity concentration problem on each square. Our question concerns the sharp large-square exponential rate.
+- [Gröchenig and Nicola](https://arxiv.org/abs/2611.31326v2), Theorem 1.1, solve the centered ball problem. Their counterexample to Gaussian majorization for unrestricted sets is a different statement. We use the ball theorem only on p. 2.
+- [Shah and Urschel](https://arxiv.org/abs/2604.15135v3), Corollaries 1.2 and 1.3, give the sharp condition-number rate for contiguous square Fourier blocks. We do not claim that constant as new. The extra step in our finite inequality is keeping the **reflected products** with a linear, rather than quadratic, cost in the large matrix norm.
+- [Our earlier note](https://github.com/DelicateNorman/chern-flatness-rate/blob/6586ae98a08d26022b16b94c369c04852578feeb/cosine/proof.pdf), for [PC-90317](https://github.com/OpenRSI-Foundation/physics-commons/issues/2935), treats a uniform shifted lattice sum of absolute ambiguity amplitudes as a sufficient estimate for a band construction. Here we use its continuous pointwise estimate on a specific family. The present tail functional is an integrated probability. We do not infer a converse for arbitrary Bloch matrices.
+
+**Consequence for that earlier method.** For integer $m$ let $E_m(f)$ be the supremum, over translates of $\mathbb Z^2$, of the sum of $|B_{f,f}|$ at translated points with $\max(|p|,|q|)\ge m$. Then $L_-\le E_m(f)^2$: average the sum of the squares over a unit cell. For even densities in both representations, pp. 2 and 8 therefore give $E_m(f)\ge e^{-(8G/\pi)m^2-O(\log m)}$. Page 7 of the earlier note gives the reverse estimate up to a polynomial for the pulse on p. 9. Thus the best exponent for this scalar estimate in the symmetric class is exactly $8G/\pi$.
+
+See the reproduction guide for software, scripts, diagnostic output and licenses.
